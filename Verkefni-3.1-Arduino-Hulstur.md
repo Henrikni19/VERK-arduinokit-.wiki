@@ -1,1 +1,1 @@
-![](Arduinobox.png)
+![https://raw.githubusercontent.com/Henrikni19/VERK-arduinokit-/master/KEST/Arduinobox.png](Arduinobox.png)
