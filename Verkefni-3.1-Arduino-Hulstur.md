@@ -5,3 +5,5 @@ Tilgangurinn á að hafa hulstrið er að vernda arduinoið, boxið er hannað t
 Þarf að passa að boxið sé vel hannað með því að hafa réttar mælingar of hafa boxið nógu þykkt svo það brotnar ekki.
 
 Ég notaði Tinkercad til að hanna boxið fyror arduinoið.
+
+https://www.tinkercad.com/things/5moki4qEeOq-arduino-henrik
