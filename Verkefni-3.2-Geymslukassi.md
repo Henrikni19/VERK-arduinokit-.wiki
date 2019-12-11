@@ -4,3 +4,6 @@
 
 Tilgangurinn á kassanum er að  geyma aukahluti frá arduino.
 
+![kassi](https://raw.githubusercontent.com/Henrikni19/VERK-arduinokit-/master/KEST/kassi2.jpg)
+
+![kassi2](https://raw.githubusercontent.com/Henrikni19/VERK-arduinokit-/master/KEST/kassi.jpg)
